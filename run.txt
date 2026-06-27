@@ -1,0 +1,159 @@
+🌿 SMART PLANT DISEASE AI SYSTEM
+=================================
+
+✅ HOW TO RUN THE PROJECT (STEP-BY-STEP)
+
+---------------------------------------------------
+STEP 1 — OPEN PROJECT FOLDER
+---------------------------------------------------
+
+Open Command Prompt.
+
+Go to your project directory:
+
+cd D:\workspace\FYP\smart-plant-ai
+
+(Use your actual project path if different.)
+
+---------------------------------------------------
+STEP 2 — ACTIVATE VIRTUAL ENVIRONMENT
+---------------------------------------------------
+
+Run:
+
+venv\Scripts\activate
+
+You should see:
+
+(venv) D:\workspace\FYP\smart-plant-ai>
+
+---------------------------------------------------
+STEP 3 — START BACKEND (FastAPI)
+---------------------------------------------------
+
+In the SAME terminal run:
+
+uvicorn backend.app:app --reload
+
+You should see:
+
+Uvicorn running on http://127.0.0.1:8000
+
+✅ Backend is now running.
+
+---------------------------------------------------
+STEP 4 — OPEN SECOND TERMINAL
+---------------------------------------------------
+
+Open a NEW Command Prompt.
+
+Go to project folder again:
+
+cd D:\workspace\FYP\smart-plant-ai
+
+Activate venv again:
+
+venv\Scripts\activate
+
+---------------------------------------------------
+STEP 5 — START FRONTEND (Streamlit)
+---------------------------------------------------
+
+Run:
+
+streamlit run Home.py
+
+Browser will open automatically at:
+
+http://localhost:8501
+
+---------------------------------------------------
+STEP 6 — LOGIN
+---------------------------------------------------
+
+Default Admin Login:
+
+Username: admin
+Password: admin123
+
+Or create new user from Register page.
+
+---------------------------------------------------
+STEP 7 — USE THE SYSTEM
+---------------------------------------------------
+
+You can now:
+
+🔍 Detect plant disease  
+📊 View analytics dashboard  
+📜 View detection history  
+🗑 Clear history  
+📄 Download PDF report  
+🌿 View plant name + disease  
+🧠 See AI explanation  
+
+---------------------------------------------------
+IMPORTANT RULES
+---------------------------------------------------
+
+✅ Always start backend first
+✅ Then start Streamlit
+✅ Both terminals must run at same time
+✅ Do NOT close backend while using frontend
+
+---------------------------------------------------
+IF BACKEND DOES NOT RUN
+---------------------------------------------------
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+If uvicorn not found:
+
+pip install uvicorn
+
+---------------------------------------------------
+IF GROQ API NOT WORKING
+---------------------------------------------------
+
+Check .env file exists in project root:
+
+GROQ_API_KEY=your_actual_groq_key
+
+Then restart backend.
+
+---------------------------------------------------
+TO CLOSE PROJECT
+---------------------------------------------------
+
+Press CTRL + C in both terminals.
+
+---------------------------------------------------
+PROJECT STRUCTURE
+---------------------------------------------------
+
+smart-plant-ai/
+│
+├── backend/
+├── pages/
+├── database/
+├── reports/
+├── Home.py
+├── .env
+├── venv/
+
+---------------------------------------------------
+FOR VIVA PRESENTATION
+---------------------------------------------------
+
+You can say:
+
+"This system consists of a FastAPI backend integrated 
+with Groq Vision AI model and a Streamlit frontend 
+with authentication, database logging, analytics dashboard, 
+and explainable AI features for plant disease detection."
+
+---------------------------------------------------
+
+✅ PROJECT READY
